@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "country": "AU",
-  "dataVersion": "2026-11.8",
+  "dataVersion": "2026-11.9",
   "dishes": [
     {
       "id": "au-snags-bbq",
@@ -149,7 +149,7 @@
         "Place the chips on a baking tray and bake for 20 minutes until golden and crispy.",
         "Heat a skillet over medium heat with a little oil and pan-fry the chicken schnitzel for 4 minutes per side until golden brown.",
         "Transfer the chicken schnitzel to a baking dish, spoon the passata evenly over the top, place a slice of ham on the sauce, and cover generously with grated mozzarella cheese.",
-        "Bake the topped chicken in the oven for 10 minutes until the cheese is melted, bubbling, and lightly browned.",
+        "Bake the topped chicken in the oven for 10 minutes until the cheese is melted, bubbling, and lightly browned, and the chicken reaches 74°C / 165°F in the thickest part.",
         "Wash and dry some lettuce leaves for a fresh side salad.",
         "Serve the chicken parmigiana hot alongside the crispy chips and fresh lettuce."
       ],
@@ -929,7 +929,7 @@
       "instructions": [
         "Fill a large pot with water, bring to a boil over high heat, add the spaghetti, and cook for 10 minutes until tender yet firm to the bite.",
         "Finely dice the onion, mince the garlic cloves, and grate the carrots.",
-        "Place a large frying pan over medium-high heat for 2 minutes, add the pork and veal mince, and cook for 6 minutes, breaking it apart with a wooden spoon until browned and no longer pink.",
+        "Place a large frying pan over medium-high heat for 2 minutes, add the pork and veal mince, and cook for 6 minutes, breaking it apart with a wooden spoon until browned, no longer pink and 71°C / 160°F.",
         "Add the diced onion, minced garlic, and grated carrots to the pan, cooking for 5 minutes until the onion is soft and translucent.",
         "Pour in the passata and sprinkle the mixed herbs, stirring well to combine.",
         "Reduce the heat to low and let the sauce simmer gently for 15 minutes until it thickens enough to coat the back of a spoon.",
@@ -8532,7 +8532,7 @@
       "instructions": [
         "Bring a large pot of salted water to a rolling boil over high heat, add penne, and cook for 10 minutes until al dente, then drain.",
         "Dice chicken breast into bite-sized pieces and mince garlic.",
-        "Heat a large skillet over medium-high heat with a little oil, add the chicken breast, and cook for 8 minutes until golden and no longer pink inside.",
+        "Heat a large skillet over medium-high heat with a little oil, add the chicken breast, and cook for 8 minutes until golden, no longer pink inside and 74°C / 165°F in the thickest piece.",
         "Turn the heat down to medium, add minced garlic and cream to the skillet, and simmer for 4 minutes until the sauce begins to thicken.",
         "Stir in freshly grated parmesan cheese until melted and smooth, then fold in fresh spinach until wilted.",
         "Add the drained penne directly into the creamy sauce, toss well to coat, and serve immediately."
@@ -9071,7 +9071,7 @@
         "Preheat your oven to 190°C / 375°F.",
         "Cook rice in a pot with water over medium-high heat for 15 minutes until tender, then mix with corn kernels.",
         "Dice chicken breast into small cubes.",
-        "Heat a skillet over medium-high heat with a splash of oil, add the chicken breast, and cook for 6 minutes until no longer pink.",
+        "Heat a skillet over medium-high heat with a splash of oil, add the chicken breast, and cook for 6 minutes until no longer pink inside and 74°C / 165°F in the thickest piece.",
         "Stir tomato sauce, honey, and smoked paprika into the chicken until well combined and simmering.",
         "In a baking dish, layer the rice and corn mixture, top with the BBQ chicken sauce, and cover generously with grated cheddar cheese.",
         "Bake in the oven for 15 minutes until the cheese is melted, bubbly, and golden on top."
@@ -9163,7 +9163,7 @@
         "Dice chicken breast into bite-sized pieces and mince garlic.",
         "Melt butter in a large pot over medium-high heat, add the chicken breast, and cook for 7 minutes until golden brown.",
         "Add minced garlic and dry pasta to the pot along with milk and enough water to submerge the pasta.",
-        "Bring the liquid to a simmer over medium heat, stirring frequently, and cook for 12 minutes until the pasta is tender and the sauce starts to thicken.",
+        "Bring the liquid to a simmer over medium heat, stirring frequently, and cook for 12 minutes until the pasta is tender, the sauce starts to thicken and the chicken reaches 74°C / 165°F.",
         "Chop broccoli into small florets and stir them into the pot for the last 4 minutes of cooking until bright green and tender.",
         "Remove from heat, stir in freshly grated parmesan cheese until a creamy sauce forms, and serve hot."
       ],
@@ -9536,7 +9536,7 @@
         "Heat a large pot over medium heat with a drizzle of oil, add the chicken thighs, and sear for 5 minutes until lightly browned on all sides.",
         "Add the diced onion, minced garlic, and sliced mushrooms to the pot, cooking for 4 minutes until the onions are soft and translucent and the mushrooms release their moisture.",
         "Pour the uncooked rice and chicken broth directly into the pot, stirring well to combine all ingredients.",
-        "Bring the liquid to a boil over high heat, then immediately cover with a tight-fitting lid, reduce heat to low, and simmer for 18 minutes without opening the lid until the rice is tender and the liquid is absorbed.",
+        "Bring the liquid to a boil over high heat, then immediately cover with a tight-fitting lid, reduce heat to low, and simmer for 18 minutes without opening the lid until the rice is tender, the liquid is absorbed and the chicken reaches 74°C / 165°F.",
         "Remove from heat, stir in the grated Parmesan cheese until melted and creamy, and let rest covered for 3 minutes before serving."
       ],
       "supportedSlots": [
@@ -10269,7 +10269,7 @@
         "Preheat your oven to 190°C / 375°F and grease a baking dish with butter.",
         "Rinse the white rice, combine with water in a pot, and boil over medium-high heat for 12 minutes until partially cooked and tender.",
         "Cut the chicken breast into bite-sized pieces and chop the broccoli into small florets.",
-        "Melt the butter in a skillet over medium heat, add the chicken breast pieces, and cook for 6 minutes until no longer pink inside.",
+        "Melt the butter in a skillet over medium heat, add the chicken breast pieces, and cook for 6 minutes until no longer pink inside and 74°C / 165°F in the thickest piece.",
         "Stir in the chicken broth and milk, bringing the mixture to a gentle simmer for 4 minutes.",
         "Combine the cooked rice, chicken mixture, and raw broccoli florets directly in the greased baking dish, top generously with shredded cheddar cheese, and bake in the oven for 18 minutes until bubbling and golden on top."
       ],
@@ -11055,7 +11055,7 @@
       ],
       "instructions": [
         "Bring a large pot of salted water to a rolling boil over high heat, add the egg noodles, and cook for 8 minutes until tender yet firm to the bite.",
-        "Heat a large skillet over medium-high heat, add the ground beef and chopped onion, and cook for 6 minutes until the meat is browned and no longer pink inside.",
+        "Heat a large skillet over medium-high heat, add the ground beef and chopped onion, and cook for 6 minutes until the meat is browned, no longer pink inside and 71°C / 160°F.",
         "Slice the mushrooms and add them to the skillet with the beef, cooking for 4 minutes until they turn soft and brown.",
         "Pour the beef broth into the skillet and simmer over medium heat for 5 minutes until the liquid reduces slightly.",
         "Turn off the heat, stir in the sour cream until smooth and creamy, then serve the sauce over the drained egg noodles."
@@ -12029,9 +12029,9 @@
       ],
       "instructions": [
         "Rinse 1 cup of white rice in a fine-mesh sieve until the water runs clear, then combine it with 2 cups of water in a saucepan, bring to a boil, cover, and simmer on low heat for 18 minutes until the water is absorbed and the rice is fluffy.",
-        "Heat a large skillet or wok over medium-high heat, add the ground pork, and cook for 5 minutes, breaking it apart with a wooden spoon until browned and no longer pink.",
+        "Heat a large skillet or wok over medium-high heat, add the ground pork, and cook for 5 minutes, breaking it apart with a wooden spoon until browned, no longer pink and 71°C / 160°F.",
         "Push the pork to one side of the skillet, crack the eggs into the empty side, and scramble them for 2 minutes until set.",
-        "Diced carrots and frozen peas into the skillet and toss everything together for 3 minutes until the vegetables are tender.",
+        "Add the diced carrots and frozen peas to the skillet and toss everything together for 3 minutes until the vegetables are tender.",
         "Add the cooked white rice to the skillet, breaking up any clumps with your spatula.",
         "Pour the soy sauce over the rice mixture and stir constantly for 3 minutes until the rice is heated through and evenly coated.",
         "Remove from heat once the rice is steaming and slightly toasted, then serve hot."
@@ -12115,7 +12115,7 @@
       ],
       "instructions": [
         "Bring a large pot of salted water to a rolling boil over high heat, add the egg noodles, and cook for 6 minutes until tender, then drain in a colander.",
-        "Heat a large skillet over medium-high heat, add the ground pork, and cook for 5 minutes, breaking it apart with a spoon until fully browned.",
+        "Heat a large skillet over medium-high heat, add the ground pork, and cook for 5 minutes, breaking it apart with a spoon until fully browned, no longer pink and 71°C / 160°F.",
         "Add the minced garlic and freshly grated ginger to the pork, stirring continuously for 1 minute until fragrant.",
         "Thinly slice the cabbage and add it directly to the skillet with the pork.",
         "Sauté the cabbage and pork together for 5 minutes until the cabbage is soft and wilted.",
@@ -12283,7 +12283,7 @@
       "instructions": [
         "Rinse 1 cup of white rice, combine with 2 cups of water in a pot, bring to a boil, then cover and simmer on low heat for 18 minutes until fluffy.",
         "Cut the pork loin into small bite-sized cubes.",
-        "Heat a skillet over medium-high heat with a drizzle of oil, add the cubed pork loin, and cook for 6 minutes until browned on all sides.",
+        "Heat a skillet over medium-high heat with a drizzle of oil, add the cubed pork loin, and cook for 6 minutes until browned on all sides and 63°C / 145°F inside.",
         "Sprinkle the ground cumin and a pinch of salt over the pork, tossing well for 1 minute until fragrant.",
         "Rinse and drain the canned black beans, then add them to the skillet along with the sweetcorn.",
         "Cook the mixture on medium heat for 4 minutes until the beans and corn are heated through.",
@@ -12365,7 +12365,7 @@
       "instructions": [
         "Bring a large pot of salted water to a rolling boil over high heat, add the penne pasta, and cook for 10 minutes until al dente, then drain.",
         "Remove the casings from the pork sausage and crumble the meat into a large skillet over medium-high heat.",
-        "Cook the sausage for 6 minutes, breaking it up with a wooden spoon until browned and cooked through.",
+        "Cook the sausage for 6 minutes, breaking it up with a wooden spoon until browned, no longer pink and 71°C / 160°F.",
         "Finely chop the onion and mince the garlic, then add them directly to the sausage in the skillet.",
         "Sauté for 4 minutes until the onion is soft and translucent.",
         "Pour the chopped tomatoes into the skillet, reduce the heat to medium-low, and simmer for 8 minutes until the sauce thickens.",
@@ -12447,7 +12447,7 @@
       "instructions": [
         "Bring a large pot of salted water to a rolling boil, add the penne pasta, and cook for 10 minutes until al dente, then drain.",
         "Remove the casings from the pork sausage and add the meat to a large skillet over medium-high heat.",
-        "Cook the sausage for 6 minutes, breaking it apart with a spoon until completely browned.",
+        "Cook the sausage for 6 minutes, breaking it apart with a spoon until completely browned, no longer pink and 71°C / 160°F.",
         "Add the minced garlic to the skillet and cook for 1 minute until fragrant.",
         "Pour the cream into the skillet and bring to a gentle simmer on medium heat for 4 minutes until it thickens slightly.",
         "Add the fresh baby spinach to the skillet and stir for 2 minutes until the spinach is fully wilted into the sauce.",
@@ -12533,7 +12533,7 @@
         "Slice the pork sausage into rounds and scatter them across the baking sheet among the vegetables.",
         "In a small bowl, mix the Dijon mustard with a splash of olive oil, then brush or drizzle it over the sausage and vegetables.",
         "Roast everything in the oven for 30 minutes, tossing halfway through.",
-        "Check that the potatoes are fork-tender and the sausage is fully cooked and browned, then serve hot."
+        "Check that the potatoes are fork-tender and the sausage is browned and reaches 71°C / 160°F inside, then serve hot."
       ],
       "supportedSlots": [
         "DINNER"
@@ -12615,7 +12615,7 @@
         "Remove the sausage from the pot temporarily, and add the onion, garlic, and carrots to the remaining sausage fat in the pot.",
         "Sauté the vegetables on medium heat for 6 minutes until the carrots and onions are soft.",
         "Pour in the chopped tomatoes and the canned beans with their liquid, then return the sausage chunks to the pot.",
-        "Bring the pot to a gentle simmer on medium-low heat, cover with a lid, and cook for 14 minutes until the sauce is thick and the carrots are tender, then serve."
+        "Bring the pot to a gentle simmer on medium-low heat, cover with a lid, and cook for 14 minutes until the sauce is thick, the carrots are tender and the sausage reaches 71°C / 160°F inside, then serve."
       ],
       "supportedSlots": [
         "DINNER"
@@ -12939,7 +12939,7 @@
       ],
       "instructions": [
         "Finely chop the onion and sauté it in a large pan over medium heat for 5 minutes until soft and translucent.",
-        "Add the lamb mince and ground cumin to the pan, cooking for 7 minutes until browned and no longer pink inside.",
+        "Add the lamb mince and ground cumin to the pan, cooking for 7 minutes until browned, no longer pink inside and 71°C / 160°F.",
         "Rinse the basmati rice under cold water until the water runs clear.",
         "Add the rice, frozen peas, and broth to the pan with the lamb, stirring to combine.",
         "Bring the liquid to a boil over high heat, then reduce the heat to low, cover with a lid, and simmer for 15 minutes until the liquid is absorbed and rice is fluffy."
