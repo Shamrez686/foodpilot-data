@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "country": "ZA",
-  "dataVersion": "2026-11.9",
+  "dataVersion": "2026-11.10",
   "dishes": [
     {
       "id": "za-pap-boerewors",
@@ -736,7 +736,7 @@
       ],
       "cuisine": "South African",
       "defaultFitReason": "optional",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/hsp1fo1763327867.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg"
     },
     {
       "id": "za-mince-and-rice",
@@ -1903,7 +1903,7 @@
       ],
       "cuisine": "South African",
       "defaultFitReason": "optional",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg"
     },
     {
       "id": "za-roti-curry",
@@ -2070,7 +2070,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/gr4lo51763791826.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/5pmn0g1779813285.jpg"
     },
     {
       "id": "za-pack-peanut-butter-banana-oats",
@@ -2434,7 +2434,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/h3ijwo1581013377.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg"
     },
     {
       "id": "za-pack-savory-cheddar-egg-oats",
@@ -2652,7 +2652,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/1550440197.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/hqaejl1695738653.jpg"
     },
     {
       "id": "za-pack-ham-cheese-scramble",
@@ -3118,7 +3118,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/d8bfyg1764117503.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg"
     },
     {
       "id": "za-pack-cottage-egg-toast-melts",
@@ -3930,7 +3930,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/pa03n41777540582.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg"
     },
     {
       "id": "za-pack-cheesy-potato-breakfast-skillet",
@@ -4366,7 +4366,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/1550440197.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg"
     },
     {
       "id": "za-pack-ham-spinach-breakfast-quesadilla",
@@ -4582,7 +4582,7 @@
       ],
       "cuisine": "Breakfast",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/1549542994.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/lz9rw91779733434.jpg"
     },
     {
       "id": "za-pack-classic-tuna-avocado-salad",
@@ -4909,7 +4909,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/t5rgav1784659936.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ypxvwv1505333929.jpg"
     },
     {
       "id": "za-pack-mediterranean-chicken-couscous",
@@ -5159,7 +5159,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/wsu0rc1761848482.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ae6clc1760524712.jpg"
     },
     {
       "id": "za-pack-black-bean-corn-burrito-bowl",
@@ -5242,7 +5242,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/xrxz7h1782592711.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/x0mreq1784577446.jpg"
     },
     {
       "id": "za-pack-chicken-black-bean-burrito-bowl",
@@ -5475,7 +5475,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/o7p9581608589317.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xutquv1505330523.jpg"
     },
     {
       "id": "za-pack-tuna-cheddar-melt-sandwich",
@@ -5633,7 +5633,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/p9tebp1764118792.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/stpuws1511191310.jpg"
     },
     {
       "id": "za-pack-spiced-red-lentil-soup",
@@ -5723,7 +5723,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/sqpqtp1515365614.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/zadvgb1699012544.jpg"
     },
     {
       "id": "za-pack-chicken-sweetcorn-noodle-soup",
@@ -5890,7 +5890,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/b5ft861583188991.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg"
     },
     {
       "id": "za-pack-black-bean-tomato-chili-soup",
@@ -6049,7 +6049,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/swo87v1763595282.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ae6clc1760524712.jpg"
     },
     {
       "id": "za-pack-chicken-pesto-pasta-salad",
@@ -6694,7 +6694,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ssyqwr1511451678.jpg"
     },
     {
       "id": "za-pack-greek-chicken-salad-bowl",
@@ -7333,7 +7333,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ypxvwv1505333929.jpg"
     },
     {
       "id": "za-pack-broccoli-ham-pasta-bowl",
@@ -7672,7 +7672,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/1529446137.jpg"
     },
     {
       "id": "za-pack-beef-broccoli-rice-prep",
@@ -8085,7 +8085,7 @@
       ],
       "cuisine": "Everyday",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/h3ijwo1581013377.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg"
     },
     {
       "id": "za-pack-pork-apple-slaw-wrap",
@@ -10256,7 +10256,7 @@
       ],
       "cuisine": "American",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/sjfgbc1779647169.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg"
     },
     {
       "id": "za-pack-balsamic-chicken-roast-veg",
@@ -14759,7 +14759,7 @@
       ],
       "cuisine": "Indian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg"
     },
     {
       "id": "za-pack-lentil-bolognese-spaghetti",
@@ -15364,7 +15364,7 @@
       ],
       "cuisine": "American",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/urzj1d1587670726.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg"
     },
     {
       "id": "za-pack-spinach-mozzarella-pasta-bake",
@@ -16203,7 +16203,7 @@
       ],
       "cuisine": "Indian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/snmtd61763426568.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg"
     },
     {
       "id": "za-pack-cabbage-potato-garlic-skillet",
@@ -16450,7 +16450,7 @@
       ],
       "cuisine": "Comfort",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/kvbotn1581012881.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/pa03n41777540582.jpg"
     },
     {
       "id": "za-pack-veggie-stir-fry-ginger-noodles",
@@ -16704,7 +16704,7 @@
       ],
       "cuisine": "Italian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/lyr07q1782505714.jpg"
     },
     {
       "id": "za-pack-black-bean-quesadilla-bake",
@@ -16951,7 +16951,7 @@
       ],
       "cuisine": "Italian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/usywpp1511189717.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg"
     },
     {
       "id": "za-pack-spiced-chickpea-potato-skillet",
@@ -17779,7 +17779,7 @@
       ],
       "cuisine": "Global",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/7xte3u1763757761.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg"
     },
     {
       "id": "za-pack-garlic-herb-tofu-potato-traybake",
@@ -17943,7 +17943,7 @@
       ],
       "cuisine": "American",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/08ez421782683409.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg"
     },
     {
       "id": "za-pack-cauliflower-fried-rice-egg",
@@ -18028,7 +18028,7 @@
       ],
       "cuisine": "Asian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vptwyt1511450962.jpg"
     },
     {
       "id": "za-pack-spiced-lentil-tacos",
@@ -18265,7 +18265,7 @@
       ],
       "cuisine": "Italian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/sjfgbc1779647169.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/vwwspt1487394060.jpg"
     },
     {
       "id": "za-pack-crispy-chickpea-broccoli-stir-fry",
@@ -18349,7 +18349,7 @@
       ],
       "cuisine": "Asian",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg"
     },
     {
       "id": "za-pack-spinach-mushroom-potato-frittata",
@@ -18432,7 +18432,7 @@
       ],
       "cuisine": "European",
       "defaultFitReason": "Priced from local store staples and built for everyday budgets.",
-      "imageUrl": "https://www.themealdb.com/images/media/meals/lyr07q1782505714.jpg"
+      "imageUrl": "https://www.themealdb.com/images/media/meals/hqaejl1695738653.jpg"
     }
   ]
 }
